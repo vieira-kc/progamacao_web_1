@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exemplo Completo de HTML5 Semântico</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- CABEÇALHO PRINCIPAL DO SITE -->
+    <header>
+        <h1>Portal de Tecnologia & Semântica</h1>
+        <p>Aprenda desenvolvimento web moderno com estrutura acessível e semântica.</p>
+        
+        <!-- NAVEGAÇÃO PRINCIPAL -->
+        <nav>
+            <ul>
+                <li><a href="#artigo-principal">Artigo Principal</a></li>
+                <li><a href="#tutoriais">Tutoriais</a></li>
+                <li><a href="#midia">Mídia</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+        <div class="d_whats">
+            <p class="p_whats"><strong>W</strong></p>
+        </div>whats
+    </header>
+
+    <!-- CONTEÚDO PRINCIPAL DA PÁGINA -->
+    <main>
+        <section>
+            <h2>Titulo2</h2>
+            <p><strong>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nulla maiores nesciunt magni dicta doloremque dignissimos temporibus sapiente voluptate quasi sint, inventore, corporis, ratione sit! Corrupti sapiente dolores dignissimos quia quis?</strong></p>
+        </section>
+
+         <section>
+            <h2>Titulo2</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nulla maiores nesciunt magni dicta doloremque dignissimos temporibus sapiente voluptate quasi sint, inventore, corporis, ratione sit! Corrupti sapiente dolores dignissimos quia quis?</p>
+        </section>
+
+         <section>
+            <h2>Titulo2</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nulla maiores nesciunt magni dicta doloremque dignissimos temporibus sapiente voluptate quasi sint, inventore, corporis, ratione sit! Corrupti sapiente dolores dignissimos quia quis?</p>
+        </section>
+
+         <section>
+            <h2>Titulo2</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nulla maiores nesciunt magni dicta doloremque dignissimos temporibus sapiente voluptate quasi sint, inventore, corporis, ratione sit! Corrupti sapiente dolores dignissimos quia quis?</p>
+        </section>
+
+        <!-- SEÇÃO DE APRESENTAÇÃO / DESTAQUE -->
+        <section id="artigo-principal">
+            
+            <article>
+              
+
+                <p>O HTML semântico fornece <mark>significado</mark> à estrutura do documento em vez de apenas definir sua aparência visual.</p>
+                
+                <p>Por exemplo, a tag <code>&lt;article&gt;</code> define um conteúdo independente e reutilizável.</p>
+
+                <!-- CITAÇÃO DE BLOCO -->
+                <blockquote cite="https://www.w3.org">
+                    "A Web é para todos. A acessibilidade garante que pessoas com deficiência possam usar e contribuir para a Web."
+                </blockquote>
+
+                <!-- ELEMENTOS DE CONTEÚDO DIVERSOS -->
+                <p>Para aprender HTML, você precisa entender <abbr title="HyperText Markup Language">HTML</abbr> e <abbr title="Cascading Style Sheets">CSS</abbr>.</p>
+                
+                <p>Pressione <kbd>Ctrl</kbd> + <kbd>S</kbd> para salvar seu arquivo HTML.</p>
+
+                <p>A fórmula da água é H<sub>2</sub>O e a equação do quadrado é x<sup>2</sup>.</p>
+
+                <p>Este é um texto com <del>informação desatualizada</del> e <ins>informação inserida</ins>.</p>
+
+                <p>Estude os conceitos <dfn id="semantica">semânticos</dfn>, que definem o sentido de cada elemento.</p>
+
+                <!-- DETALHES RETRÁTEIS / EXPANDÍVEIS -->
+                <details>
+                    <summary>Clique para ler mais detalhes sobre o artigo</summary>
+                    <p>O HTML5 introduziu diversas tags que ajudam leitores de tela e motores de busca (SEO) a entenderem melhor a hierarquia da página.</p>
+                </details>
+
+                <footer>
+                    <p>Categorias: <a href="#">Desenvolvimento Web</a> | <a href="#">HTML5</a></p>
+                </footer>
+            </article>
+
+        </section>
+
+        <hr>
+
+        <!-- SEÇÃO DE TUTORIAIS / DADOS E TABELAS -->
+        <section id="tutoriais">
+            <h2>Estatísticas e Progresso</h2>
+
+            <!-- FIGURA COM LEGENDA -->
+            <figure>
+                <figcaption>Gráfico representando o progresso do aprendizado:</figcaption>
+                <label for="progresso-html">Progresso em HTML5:</label>
+                <progress id="progresso-html" value="85" max="100">85%</progress>
+                <br>
+                <label for="nivel-satisfacao">Nível de conhecimento:</label>
+                <meter id="nivel-satisfacao" value="0.8" min="0" max="1">80%</meter>
+            </figure>
+
+            <h3>Tabela Semântica de Conteúdos</h3>
+            <table>
+                <caption>Cronograma de Estudos do Módulo</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Módulo</th>
+                        <th scope="col">Tópico</th>
+                        <th scope="col">Duração</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Estrutura Básica</td>
+                        <td>2 horas</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Tags Semânticas</td>
+                        <td>4 horas</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <td colspan="2">Carga Horária Total</td>
+                        <td>6 horas</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </section>
+
+        <hr>
+
+        <!-- SEÇÃO DE MÍDIA -->
+        <section id="midia">
+            <h2>Conteúdo Multimídia</h2>
+            
+            <figure>
+                <audio controls>
+                    <source src="audio-exemplo.mp3" type="audio/mpeg">
+                    Seu navegador não suporta o elemento de áudio.
+                </audio>
+                <figcaption>Áudio explicativo sobre a aula.</figcaption>
+            </figure>
+
+            <figure>
+                <video controls width="320">
+                    <source src="video-exemplo.mp4" type="video/mp4">
+                    <track kind="subtitles" src="legendas.vtt" srclang="pt" label="Português">
+                    Seu navegador não suporta o elemento de vídeo.
+                </video>
+                <figcaption>Vídeo demonstrativo do projeto.</figcaption>
+            </figure>
+        </section>
+
+        <hr>
+
+        <!-- SEÇÃO DE FORMULÁRIO -->
+        <section id="contato">
+            <h2>Entre em Contato</h2>
+            
+            <form action="#" method="post">
+                <fieldset>
+                    <legend>Informações Pessoais</legend>
+
+                    <div>
+                        <label for="nome">Nome Completo:</label>
+                        <input type="text" id="nome" name="nome" required autocomplete="name">
+                    </div>
+
+                    <div>
+                        <label for="email">E-mail:</label>
+                        <input type="email" id="email" name="email" required autocomplete="email">
+                    </div>
+
+                    <div>
+                        <label for="interesses">Área de Interesse:</label>
+                        <input list="opcoes-interesse" id="interesses" name="interesses">
+                        <datalist id="opcoes-interesse">
+                            <option value="Frontend">
+                            <option value="Backend">
+                            <option value="Design UX/UI">
+                        </datalist>
+                    </div>
+
+                    <div>
+                        <label for="mensagem">Mensagem:</label><br>
+                        <textarea id="mensagem" name="mensagem" rows="4" cols="40"></textarea>
+                    </div>
+
+                    <div>
+                        <button type="submit">Enviar Mensagem</button>
+                    </div>
+                </fieldset>
+            </form>
+        </section>
+
+    </main>
+
+    <!-- BARRA LATERAL / CONTEÚDO PERIFÉRICO -->
+    <aside>
+        <h2>Artigos Relacionados</h2>
+        <nav>
+            <ul>
+                <li><a href="#">Guia Completo de CSS Flexbox</a></li>
+                <li><a href="#">Introdução ao JavaScript ES6</a></li>
+                <li><a href="#">Boas Práticas de Acessibilidade (WCAG)</a></li>
+            </ul>
+        </nav>
+    </aside>
+
+    <!-- RODAPÉ DA PÁGINA -->
+    <footer>
+        <p>&copy; 2026 Portal de Tecnologia & Semântica. Todos os direitos reservados.</p>
+        <p><small>Este site foi construído estritamente com HTML5 semântico e puro.</small></p>
+    </footer>
+
+</body>
+</html>
